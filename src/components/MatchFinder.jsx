@@ -181,7 +181,7 @@ const MatchFinder = () => {
     if (!skill.trim()) return alert('Please enter a skill');
 
     try {
-      const res = await axios.post('http://localhost:5000/api/users/match', { skill: skill.trim() });
+      const res = await axios.post('https://skillbridge-backend-1-f86d.onrender.com/api/users/match', { skill: skill.trim() });
       setMatches(res.data);
     } catch (err) {
       alert('Error finding matches');
@@ -196,7 +196,7 @@ const MatchFinder = () => {
     if (!fromUserId) return alert('You must be logged in');
 
     try {
-      const res = await axios.post('http://localhost:5000/api/match/send-request', {
+      const res = await axios.post('https://skillbridge-backend-1-f86d.onrender.com/api/match/send-request', {
         fromUserId,
         toUserId,
         skill: skill.trim(),

@@ -63,7 +63,7 @@ const Signup = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     try {
-      await axios.post('http://localhost:5000/api/auth/signup', {
+      await axios.post('https://skillbridge-backend-1-f86d.onrender.com/api/auth/signup', {
         ...formData,
         skillsCanTeach: [formData.skillsCanTeach],
         skillsWantToLearn: [formData.skillsWantToLearn],
